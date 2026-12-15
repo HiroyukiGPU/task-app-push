@@ -1,0 +1,8 @@
+{
+  "name": "task-app-push-sender",
+  "private": true,
+  "type": "module",
+  "description": "リマインダーのプッシュ通知を送る（GitHub Actions から数分おきに実行）",
+  "scripts": { "send": "node send.mjs" },
+  "dependencies": { "firebase-admin": "^13.0.0" }
+}
